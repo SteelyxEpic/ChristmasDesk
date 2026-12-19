@@ -9,3 +9,4 @@ Explore the 3 drawers in each of our desks and find out our first video, first d
 
 Have fun!~
 
+<img width="1842" height="995" alt="image" src="https://github.com/user-attachments/assets/9eaf5193-cb75-40f0-9ca2-326bfd3ac01d" />
