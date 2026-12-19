@@ -6,7 +6,7 @@
         <title>My Christmas Page</title>
         <link rel="stylesheet" type="text/css" href=".css">
     </head>
-    <body style="background-color: rgb(171, 121, 218);">
+    <body >
         <div class="snow-container">
     <div class="snow foreground"></div>
     <div class="snow foreground layered"></div>
@@ -19,24 +19,23 @@
 </div>
 <div class="sidenav">
     <h1>Desks!</h1>
-    <a href="index.html">desk 1</a>
-        <a href="desk2.html">desk 2</a>
-  <a href="#clients">Clients</a>
-  <a href="#contact">Contact</a>
+    <a href="index.html">Missy</a>
+        <a href="desk2.html">Me!~</a>
 </div>
-<div class="main">
     <header style="text-align: center;">
         <h1>Ho Ho Ho!</h1>
-        <p>Welcome to my desk! &lt;3</p>
+        <p>Welcome to the desk of Missy! &lt;3</p>
     </header>
  
     <main>
+        
         <section>
             <div class="notebook">
-                <h2>Look around!</h2>
-                <p>Find treasures, trinkets and surprises!</p>
+                <h2 style="font-size: 30px;">Look around!</h2>
+                <p style="font-size: 20px;">Find treasures, trinkets and surprises!</p>
             </div>
         </section>
+        <audio id="drawer-sound" src="drawer.mp3" preload="auto"></audio>
         <div class="drawer" id="top-drawer">
                 <article>
         <h2>Missy</h2>
@@ -54,12 +53,26 @@
         <img src="reset.png" alt="the first drawing you made for me" width="300" height="300">
         <figcaption>The first drawing you made for me and it was a damn reset button</figcaption>
     </figure>
-    <p class="song"><a href="https://open.spotify.com/track/3AJwUDP919kvQ9QcozQPxg" target="_blank" rel="noopener">our song!</a></p>
+</div>
+        <div class="drawer" id="left-drawer2">
+    <figure>
+        <iframe
+    width="560"
+    height="315"
+    src="https://www.youtube.com/embed/T9l2cBnUtgk"
+    title="YouTube video player"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+</iframe>
+        <figcaption>Our first video!</figcaption>
+    </figure>
 </div>
     </main>
     <footer>
     <p>made with lots of love (and funnies :3) by Joshua!</p>
 </footer>
-    </div>
 </body>
+<script src="main.js"></script>
 </html>
