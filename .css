@@ -1,0 +1,105 @@
+h1 {
+    color: red;
+}
+
+.snow-container {
+    position: fixed;
+    inset: 0;  
+    overflow: hidden;
+    z-index: 2;
+    pointer-events: none;
+    background-color: transparent;
+}
+
+.snow {
+    display: block;
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    pointer-events: none;
+    background-repeat: repeat;
+    transform: translate3d(0, -100%, 0);
+    animation-name: snow;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+/* Foreground snow */
+.snow.foreground {
+    background-image: url('https://dl6rt3mwcjzxg.cloudfront.net/assets/snow/snow-large-075d267ecbc42e3564c8ed43516dd557.png');
+    animation-duration: 15s;
+}
+
+.snow.foreground.layered {
+    animation-delay: -7.5s;
+}
+
+/* Middleground snow */
+.snow.middleground {
+    background-image: url('https://dl6rt3mwcjzxg.cloudfront.net/assets/snow/snow-medium-0b8a5e0732315b68e1f54185be7a1ad9.png');
+    animation-duration: 20s;
+}
+
+.snow.middleground.layered {
+    animation-delay: -10s;
+}
+
+/* Background snow */
+.snow.background {
+    background-image: url('https://dl6rt3mwcjzxg.cloudfront.net/assets/snow/snow-small-1ecd03b1fce08c24e064ff8c0a72c519.png');
+    animation-duration: 30s;
+}
+
+.snow.background.layered {
+    animation-delay: -15s;
+}
+
+/* Snow animation */
+@keyframes snow {
+    0% {
+        transform: translate3d(0, -100%, 0);
+    }
+
+    100% {
+        transform: translate3d(15%, 100%, 0);
+    }
+}
+
+.sidenav {
+  height: 100%;
+  width: 160px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.sidenav a {
+  padding: 12px 0px 12px 0px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+}
+
+.sidenav a:hover {
+  color: #f1f1f1;
+}
+
+.main {
+  margin-left: 160px; /* Same as the width of the sidenav */
+  font-size: 28px; /* Increased text to enable scrolling */
+  padding: 0px 10px;
+}
+
+@media screen and (max-height: 450px) {
+  .sidenav {padding-top: 15px;}
+  .sidenav a {font-size: 18px;}
+}
